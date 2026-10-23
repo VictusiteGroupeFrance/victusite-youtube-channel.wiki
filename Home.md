@@ -1,1 +1,1 @@
-Welcome to the victusite-youtube-channel wiki!
+Welcome to the Victusite YouTube channel wiki!
